@@ -1,0 +1,9 @@
+
+> pokedex-catch@1.0.0 dev
+> npx ts-node src/repl.ts
+
+Pokedex > Throwing a Pokeball at squirtle...
+squirtle was caught!
+You now have 1 Pokémon in your Pokedex.
+Pokedex > Goodbye!
+Pokedex > 

@@ -1,0 +1,13 @@
+{
+  "name": "pokedex-catch",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "dev": "npx ts-node src/repl.ts"
+  },
+  "devDependencies": {
+    "typescript": "^5.2.0",
+    "ts-node": "^10.9.1",
+    "@types/node": "^20.5.0"
+  }
+}
